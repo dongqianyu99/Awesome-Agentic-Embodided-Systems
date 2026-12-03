@@ -483,6 +483,7 @@ Embodied agents require reliable state, execution, verification, and recovery un
 - **Awesome LLM Robotics**: "Awesome LLM Robotics". [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/GT-RIPL/Awesome-LLM-Robotics)
 - **Embodied AI Paper List**: "Embodied AI Paper List". [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List)
 - **NVIDIA GEAR**: "Generalist Embodied Agent Research". [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/gear/)
+- **Awesome Embodied AI**: Curated references to robot-learning models, simulation tools, datasets, and benchmarks. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://github.com/fendouai/awesome-embodied-ai)
 
 ## Contributing
 
